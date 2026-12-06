@@ -1,0 +1,87 @@
+# Problem{01}: Filled circular area of radius r, length l.
+# Input
+Please enter radius (in):
+1.0
+Please enter length (in):
+10.0
+# Output
+Name                    Value
+========================================
+radius (in):              1.0000
+length (in):              10.0000
+edge_face (in):           12.5664
+area_face (in^2):         6.2832
+area_outer (in^2):        62.8319
+area_inner (in^2):        0.0000
+volume (in^3):            31.4159
+========================================
+
+# Problem{02}: Annulus of inner radius r1 and outer radius of r2, length l.
+# Input
+Please enter outer radius (in):
+1.0
+Please enter inner radius (in):
+.5
+Please enter length (in):
+10.0
+# Output
+Name                    Value
+========================================
+radius outer (in):        1.0000
+radius inner (in):        0.5000
+length (in):              10.0000
+edge_face (in):           18.8496
+area_face (in^2):         4.7124
+area_inner (in^2):        31.4159
+area_outer (in^2):        62.8319
+volume (in^3):            23.5619
+========================================
+
+# Problem{03}: filled rectangular area with a base width of b and height h, length l.
+# Input
+Please enter base (in):
+1.0
+Please enter height (in):
+2.0
+Please enter length (in):
+10.0
+# Output
+Name                    Value
+========================================
+base (in):                1.0000
+height (in):              2.0000
+length (in):              10.0000
+edge_face (in):           12.0000
+area_face (in^2):         4.0000
+area_inner (in^2):        0.0000
+area_outer (in^2):        60.0000
+volume (in^3):            20.0000
+========================================
+
+# Problem{04}: hollow rectangle with an inner rectangle whose width is b1 and whose height is h1
+# Input
+Calling rectangle_hollow_2D_v1...
+Please enter outer base (in):
+1.0
+Please enter inner base (in):
+.75
+Please enter outer height (in):
+2.0
+Please enter inner height (in):
+1.5
+Please enter length (in):
+10.0
+# Output
+Name                    Value
+========================================
+base outer (in):          1.0000
+height inner (in):        1.5000
+base inner (in):          0.7500
+height inner (in):        1.5000
+length (in):              10.0000
+edge_face (in):           21.0000
+area_face (in^2):         1.7500
+area_inner (in^2):        45.0000
+area_outer (in^2):        60.0000
+volume (in^3):            8.7500
+========================================

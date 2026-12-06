@@ -1,0 +1,95 @@
+# Problem{01}: Filled circular area of radius r, length l.
+# Input
+P4.exe /circle /i
+Please enter radius (in):
+1.0
+Please enter length (in):
+10.0
+# - OR - 
+P4.exe /circle /p 1.0 10.0
+
+# Output
+Name                    Value
+========================================
+radius (in):              1.0000
+length (in):              10.0000
+edge_face (in):           12.5664
+area_face (in^2):         6.2832
+area_outer (in^2):        62.8319
+volume (in^3):            31.4159
+========================================
+
+# Problem{02}: rectangular area with a base b and height h, length l.
+# Input
+P4.exe /rectangle /i
+Please enter base (in):
+1.0
+Please enter height (in):
+2.0
+Please enter length (in):
+10.0
+# - OR - 
+P4.exe /rectangle /p 1.0 2.0 10.0
+
+# Output
+Name                    Value
+========================================
+base (in):                1.0000
+height (in):              2.0000
+length (in):              10.0000
+edge_face (in):           52.0000
+area_face (in^2):         4.0000
+area_outer (in^2):        60.0000
+volume (in^3):            20.0000
+========================================
+
+# Problem{03}: triangular area with sides a, b, and c, length l. 
+# Input
+P4.exe /triangle /p
+Please enter a (first side) (in):
+3.0
+Please enter b (second side) (in):
+4.0
+Please enter c (third side) (in):
+5.0
+Please enter length (in):
+10.0
+# - OR - 
+P4.exe /triangle /i 3.0 4.0 5.0 10.0
+
+# Output
+Name                    Value
+========================================
+a (in):                   3.0000
+b (in):                   4.0000
+c (in):                   5.0000
+length (in):              10.0000
+edge_face (in):           54.0000
+area_face (in^2):         12.0000
+area_outer (in^2):        120.0000
+volume (in^3):            60.0000
+========================================
+
+# Problem{04}: regular polygonal area with edge length e and edge count n, length l. 
+# Input
+P4.exe /regular_polygon /i
+Please enter edge length (in):
+1.0
+Please enter edge count: 
+4
+Please enter length (in):
+10.0
+# - OR - 
+P4.exe /regular_polygon /p 1.0 4 10.0
+
+# Output
+Name                    Value
+========================================
+edge length (in):         1.0000
+edge_count:               4
+length (in):              10.0000
+edge_face (in):           8.0000
+area_face (in^2):         2.0000
+area_outer (in^2):        48.0000
+volume (in^3):            10.0000
+========================================

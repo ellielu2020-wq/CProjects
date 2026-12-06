@@ -1,0 +1,169 @@
+# Testing circle features 
+p3_modified.exe /circle /i
+Please enter radius_min (in):
+1.0
+Please enter radius_max (in):
+2.0
+Please enter length (in):
+10.0
+Please enter n >= 2:
+5
+Calling /circle /i...
+================================================
+radius (in),1.0000,1.2500,1.5000,1.7500,2.0000
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),12.5664,15.7080,18.8496,21.9911,25.1327
+area_face (in^2),6.2832,9.8175,14.1372,19.2423,25.1327
+area_outer (in^2),62.8319,78.5398,94.2478,109.9557,125.6637
+volume (in^3),31.4159,49.0874,70.6858,96.2113,125.6637
+================================================
+results = 0
+
+p3_modified.exe /circle /p 1.0 2.0 10.0 5
+Calling /circle /p...
+================================================
+radius (in),1.0000,1.2500,1.5000,1.7500,2.0000
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),12.5664,15.7080,18.8496,21.9911,25.1327
+area_face (in^2),6.2832,9.8175,14.1372,19.2423,25.1327
+area_outer (in^2),62.8319,78.5398,94.2478,109.9557,125.6637
+volume (in^3),31.4159,49.0874,70.6858,96.2113,125.6637
+================================================
+results = 0
+ 
+# Testing rectangle features 
+P3_modified.exe /rectangle /i
+Calling /rectangle /i...
+Please enter base_min (in):
+1.0
+Please enter base_max (in):
+1.4
+Please enter height_min (in):
+2.0
+Please enter height_max (in):
+2.4
+Please enter length (in):
+10.0
+Please enter n >= 2:
+5
+================================================
+base (in),1.0000,1.1000,1.2000,1.3000,1.4000
+height (in),2.0000,2.1000,2.2000,2.3000,2.4000
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),52.0000,52.8000,53.6000,54.4000,55.2000
+area_face (in^2),4.0000,4.6200,5.2800,5.9800,6.7200
+area_outer (in^2),60.0000,64.0000,68.0000,72.0000,76.0000
+volume (in^3),20.0000,23.1000,26.4000,29.9000,33.6000
+================================================
+results = 0
+ 
+P3_modified.exe /rectangle /p 1.0 1.4 2.0 2.4 10.0 5
+Calling /rectangle /p...
+================================================
+base (in),1.0000,1.1000,1.2000,1.3000,1.4000
+height (in),2.0000,2.1000,2.2000,2.3000,2.4000
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),52.0000,52.8000,53.6000,54.4000,55.2000
+area_face (in^2),4.0000,4.6200,5.2800,5.9800,6.7200
+area_outer (in^2),60.0000,64.0000,68.0000,72.0000,76.0000
+volume (in^3),20.0000,23.1000,26.4000,29.9000,33.6000
+================================================
+results = 0
+ 
+# Testing triangle features 
+P3_modified.exe /triangle /i
+Calling /triangle /i...
+Please enter a_min (in):
+1.0
+Please enter a_max (in):
+1.4
+Please enter b_min (in):
+2.0
+Please enter b_max (in):
+2.4
+Please enter c_min (in):
+3.0
+Please enter c_max (in):
+3.4
+Please enter length (in):
+10.0
+Please enter n >= 2:
+5
+================================================
+a (in),1.0000,1.1000,1.2000,1.3000,1.4000
+b (in),2.0000,2.1000,2.2000,2.3000,2.4000
+c (in),3.0000,3.1000,3.2000,3.3000,3.4000
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),42.0000,42.6000,43.2000,43.8000,44.4000
+area_face (in^2),0.0000,1.1645,1.7462,2.2623,2.7574
+area_outer (in^2),60.0000,63.0000,66.0000,69.0000,72.0000
+volume (in^3),0.0000,5.8225,8.7310,11.3116,13.7870
+================================================
+results = 0
+ 
+P3_modified.exe /triangle /p 1.0 1.4 2.0 2.4 3.0 3.4 10.0 5
+Calling /triangle /p...
+================================================
+a (in),1.0000,1.1000,1.2000,1.3000,1.4000
+b (in),2.0000,2.1000,2.2000,2.3000,2.4000
+c (in),3.0000,3.1000,3.2000,3.3000,3.4000
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),42.0000,42.6000,43.2000,43.8000,44.4000
+area_face (in^2),0.0000,1.1645,1.7462,2.2623,2.7574
+area_outer (in^2),60.0000,63.0000,66.0000,69.0000,72.0000
+volume (in^3),0.0000,5.8225,8.7310,11.3116,13.7870
+================================================
+results = 0
+ 
+# Testing regular_polygon features 
+P3_modified.exe /regular_polygon /i
+Calling /regular_polygon /i...
+Please enter edge_length_min (in):
+1.0
+Please enter edge_length_max (in):
+2.0
+Please enter edge_count >= 3:
+4
+Please enter length (in):
+10.0
+Please enter n >= 2:
+5
+================================================
+edge_length,1.0000,1.2000,1.4000,1.6000,1.8000,2.0000
+edge_count,4,4,4,4,4
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),0.0000,0.0000,0.0000,0.0000,0.0000
+area_face (in^2),0.0000,0.0000,0.0000,0.0000,0.0000
+area_outer (in^2),0.0000,0.0000,0.0000,0.0000,0.0000
+volume (in^3),0.0000,0.0000,0.0000,0.0000,0.0000
+================================================
+results = 0
+ 
+P3_modified.exe /regular_polygon /p 1.0 2.0 4 10.0 5
+Calling /regular_polygon /p...
+================================================
+edge_length,1.0000,1.2000,1.4000,1.6000,1.8000,2.0000
+edge_count,4,4,4,4,4
+length (in),10.0000,10.0000,10.0000,10.0000,10.0000
+edge_face (in),0.0000,0.0000,0.0000,0.0000,0.0000
+area_face (in^2),0.0000,0.0000,0.0000,0.0000,0.0000
+area_outer (in^2),0.0000,0.0000,0.0000,0.0000,0.0000
+volume (in^3),0.0000,0.0000,0.0000,0.0000,0.0000
+================================================
+results = 0
+ 
+Count: 2
+argv[ 0 ] = P3_Modified.exe
+argv[ 1 ] = /h
+Usage:
+p3_modified.exe /h                                               ...calls help
+p3_modified.exe /?                                               ...calls help
+p3_modified.exe /circle /i                                       ...calls circle function interactively
+p3_modified.exe /circle /p 1.0 2.0 10.0 5                              ...calls circle function parametrically
+p3_modified.exe /rectangle /i                                    ...calls rectangle function interactively
+p3_modified.exe /rectangle /p 1.0 1.4 2.0 2.4 10.0 5                      ...calls rectangle function parametrically
+p3_modified.exe /triangle /i                                     ...calls triangle function interactively
+p3_modified.exe /triangle /p 1.0 1.4 2.0 2.4 3.0 3.4 10.0 5                    ...calls triangle function parametrically
+p3_modified.exe /regular_polygon /i                              ...calls regular_polygon function interactively
+p3_modified.exe /regular_polygon /i  1.0 2.0 4 10.0 5                  ...calls regular_polygon function parametrically
+

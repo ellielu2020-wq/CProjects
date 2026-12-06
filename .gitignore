@@ -1,0 +1,21 @@
+# Compiled files
+*.exe
+*.obj
+*.o
+*.out
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.a
+
+# Build directories
+bin/
+obj/
+Debug/
+Release/
+.vs/
+
+# Temporary files
+*.tmp
+*.log**/nbproject/private/
